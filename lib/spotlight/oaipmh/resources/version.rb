@@ -2,7 +2,7 @@ module Spotlight
   module Oaipmh
     # :nodoc:
     module Resources
-      VERSION = "4.0.10"
+      VERSION = "4.1.0"
     end
   end
 end
